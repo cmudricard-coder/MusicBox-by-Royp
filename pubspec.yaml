@@ -1,0 +1,21 @@
+name: musicbox
+description: Music player with YouTube search, local music and playlists.
+publish_to: none
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.3.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  http: ^1.2.0
+  file_picker: ^8.1.0
+  just_audio: ^0.9.40
+  just_audio_windows: ^0.2.2
+  shared_preferences: ^2.3.0
+  youtube_player_iframe: ^5.2.0
+  url_launcher: ^6.3.0
+
+flutter:
+  uses-material-design: true
